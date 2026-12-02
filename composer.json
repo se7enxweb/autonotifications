@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/autonotifications",
     "description": "Add automatic notification settings when a user registers, including digest settings. Great for advanced portal developers!",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "workflow", "cli", "solution", "extension", "notifications", "settings" ],
     "homepage": "https://github.com/se7enxweb/autonotifications",
     "license": "GPL-2.0-or-later",
@@ -24,9 +24,10 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=5.0.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "autonotifications",
         "ezpublish-legacy-extension-name": "autonotifications"
     }
 }
