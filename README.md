@@ -70,3 +70,5 @@ USAGE
 If you want to add notifications to existing users (as if they had just registered) then after setting up the workflow run:
 
     php extension/autonotifications/bin/php/update_existing_users.php
+
+**Official status:** Officially Approved for Exponential 6.
